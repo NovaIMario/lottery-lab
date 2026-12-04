@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:08:08.944Z",
+  "updated": "2026-12-04T08:44:51.601Z",
   "games": {
     "euromillions": {
       "drawNumber": 2003,
@@ -260,67 +260,67 @@
       "nextJackpot": "£500,000"
     },
     "set-for-life": {
-      "drawNumber": 805,
-      "date": "2026-11-30",
+      "drawNumber": 806,
+      "date": "2026-12-03",
       "rounds": [
         {
           "main": [
             4,
-            17,
-            23,
-            31,
+            20,
+            34,
+            35,
             38
           ],
           "bonus": [
-            5
+            1
           ]
         }
       ],
       "confirmed": true,
-      "jackpotWinners": 2,
+      "jackpotWinners": 0,
       "tiers": [
         {
           "level": 1,
-          "winners": 2,
-          "text": "£10,000 every month for 30 years"
+          "winners": 0,
+          "text": "£0"
         },
         {
           "level": 2,
-          "winners": 3,
-          "text": "£10,000 every month for one year"
+          "winners": 0,
+          "text": "£0"
         },
         {
           "level": 3,
-          "winners": 26,
-          "total": 6500
+          "winners": 18,
+          "total": 4500
         },
         {
           "level": 4,
-          "winners": 287,
-          "total": 14350
+          "winners": 207,
+          "total": 10350
         },
         {
           "level": 5,
-          "winners": 1294,
-          "total": 38820
+          "winners": 730,
+          "total": 21900
         },
         {
           "level": 6,
-          "winners": 10755,
-          "total": 215100
+          "winners": 8147,
+          "total": 162940
         },
         {
           "level": 7,
-          "winners": 16363,
-          "total": 163630
+          "winners": 10280,
+          "total": 102800
         },
         {
           "level": 8,
-          "winners": 133520,
-          "total": 667600
+          "winners": 114597,
+          "total": 572985
         }
       ],
-      "nextDraw": "2026-12-03",
+      "nextDraw": "2026-12-07",
       "nextJackpot": "£10,000 every month for 30 years"
     },
     "irish-lotto": {
