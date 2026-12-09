@@ -1,7 +1,7 @@
 {
   "game": "euromillions",
   "name": "EuroMillions",
-  "updated": "2026-12-08T23:37:08.335Z",
+  "updated": "2026-12-09T22:25:56.867Z",
   "format": {
     "since": "2016-09-27",
     "main": {
@@ -15,7 +15,7 @@
     }
   },
   "draws": [
-    {"date":"2026-12-08","main":[11,22,24,26,36],"bonus":[5,8]},
+    {"date":"2026-12-08","main":[11,22,24,26,36],"bonus":[5,8],"jackpot":118462897,"rollover":true},
     {"date":"2026-12-04","main":[2,10,16,36,50],"bonus":[9,10],"jackpot":108433000,"rollover":true},
     {"date":"2026-12-01","main":[10,14,15,17,23],"bonus":[8,12],"jackpot":57165766,"rollover":true},
     {"date":"2026-11-27","main":[12,17,26,34,38],"bonus":[5,9],"jackpot":49972473,"rollover":true},
