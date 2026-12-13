@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T23:05:29.588Z",
+  "updated": "2026-12-13T04:39:14.988Z",
   "games": {
     "euromillions": {
       "drawNumber": 2006,
@@ -324,7 +324,7 @@
       "nextJackpot": "£10,000 every month for 30 years"
     },
     "irish-lotto": {
-      "date": "2026-12-09",
+      "date": "2026-12-12",
       "confirmed": true,
       "jackpotWinners": 0,
       "tiers": [
@@ -334,54 +334,54 @@
             0
           ],
           "winners": 0,
-          "each": 2749071
+          "each": 3128188
         },
         {
           "match": [
             5,
             1
           ],
-          "winners": 0,
-          "each": 26818
+          "winners": 2,
+          "each": 34300
         },
         {
           "match": [
             5,
             0
           ],
-          "winners": 3,
-          "each": 5431
+          "winners": 33,
+          "each": 769
         },
         {
           "match": [
             4,
             1
           ],
-          "winners": 45,
-          "each": 91
+          "winners": 44,
+          "each": 145
         },
         {
           "match": [
             4,
             0
           ],
-          "winners": 670,
-          "each": 38
+          "winners": 1220,
+          "each": 32
         },
         {
           "match": [
             3,
             1
           ],
-          "winners": 969,
-          "each": 17
+          "winners": 1133,
+          "each": 23
         },
         {
           "match": [
             2,
             1
           ],
-          "winners": 7987,
+          "winners": 10530,
           "each": 4
         },
         {
@@ -389,11 +389,11 @@
             3,
             0
           ],
-          "winners": 11212,
+          "winners": 17986,
           "each": 4
         }
       ],
-      "jackpot": "€2,749,071"
+      "jackpot": "€3,128,188"
     },
     "eurojackpot": {
       "date": "2026-12-11",
