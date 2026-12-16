@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-15T03:36:14.908Z",
+  "updated": "2026-12-16T02:56:15.848Z",
   "games": {
     "euromillions": {
-      "drawNumber": 2006,
-      "date": "2026-12-11",
+      "drawNumber": 2007,
+      "date": "2026-12-15",
       "rounds": [
         {
           "main": [
-            22,
+            11,
+            19,
             25,
-            32,
-            37,
-            39
+            43,
+            50
           ],
           "bonus": [
-            3,
-            4
+            2,
+            6
           ]
         }
       ],
       "confirmed": true,
-      "jackpot": "£131,711,753",
-      "jackpotWinners": 1,
+      "jackpot": "£14,266,400",
+      "jackpotWinners": 0,
       "tiers": [
         {
           "level": 1,
@@ -30,67 +30,67 @@
         },
         {
           "level": 2,
-          "winners": 2,
-          "total": 360044.4
+          "winners": 0,
+          "total": 0
         },
         {
           "level": 3,
-          "winners": 1,
-          "total": 33659.3
+          "winners": 2,
+          "total": 169445
         },
         {
           "level": 4,
-          "winners": 14,
-          "total": 15288
+          "winners": 5,
+          "total": 5433.5
         },
         {
           "level": 5,
-          "winners": 244,
-          "total": 23936.4
+          "winners": 125,
+          "total": 11387.5
         },
         {
           "level": 6,
-          "winners": 547,
-          "total": 26967.1
+          "winners": 322,
+          "total": 12783.4
         },
         {
           "level": 7,
-          "winners": 528,
-          "total": 18744
+          "winners": 265,
+          "total": 9089.5
         },
         {
           "level": 8,
-          "winners": 8156,
-          "total": 95425.2
+          "winners": 4826,
+          "total": 42951.4
         },
         {
           "level": 9,
-          "winners": 11486,
-          "total": 102225.4
+          "winners": 5901,
+          "total": 48978.3
         },
         {
           "level": 10,
-          "winners": 23877,
-          "total": 188628.3
+          "winners": 13498,
+          "total": 95835.8
         },
         {
           "level": 11,
-          "winners": 44149,
-          "total": 233989.7
+          "winners": 24899,
+          "total": 104575.8
         },
         {
           "level": 12,
-          "winners": 177628,
-          "total": 728274.8
+          "winners": 88007,
+          "total": 343227.3
         },
         {
           "level": 13,
-          "winners": 364470,
-          "total": 1166304
+          "winners": 193796,
+          "total": 562008.4
         }
       ],
-      "nextDraw": "2026-12-15",
-      "nextJackpot": "£14,000,000"
+      "nextDraw": "2026-12-18",
+      "nextJackpot": "£24,000,000"
     },
     "lotto": {
       "drawNumber": 3232,
@@ -191,19 +191,19 @@
       "nextJackpot": "£6,786,143"
     },
     "thunderball": {
-      "drawNumber": 4025,
-      "date": "2026-12-12",
+      "drawNumber": 4026,
+      "date": "2026-12-15",
       "rounds": [
         {
           "main": [
-            4,
-            7,
-            24,
-            27,
-            38
+            14,
+            26,
+            28,
+            29,
+            31
           ],
           "bonus": [
-            12
+            4
           ]
         }
       ],
@@ -217,46 +217,46 @@
         },
         {
           "level": 2,
-          "winners": 2,
-          "total": 10000
+          "winners": 1,
+          "total": 5000
         },
         {
           "level": 3,
-          "winners": 34,
-          "total": 8500
+          "winners": 18,
+          "total": 4500
         },
         {
           "level": 4,
-          "winners": 473,
-          "total": 47300
+          "winners": 273,
+          "total": 27300
         },
         {
           "level": 5,
-          "winners": 1108,
-          "total": 22160
+          "winners": 697,
+          "total": 13940
         },
         {
           "level": 6,
-          "winners": 15854,
-          "total": 158540
+          "winners": 9515,
+          "total": 95150
         },
         {
           "level": 7,
-          "winners": 12017,
-          "total": 120170
+          "winners": 7443,
+          "total": 74430
         },
         {
           "level": 8,
-          "winners": 45065,
-          "total": 225325
+          "winners": 28763,
+          "total": 143815
         },
         {
           "level": 9,
-          "winners": 53137,
-          "total": 159411
+          "winners": 33958,
+          "total": 101874
         }
       ],
-      "nextDraw": "2026-12-15",
+      "nextDraw": "2026-12-16",
       "nextJackpot": "£500,000"
     },
     "set-for-life": {
@@ -396,7 +396,7 @@
       "jackpot": "€3,276,280"
     },
     "eurojackpot": {
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "confirmed": true,
       "jackpotWinners": 0,
       "tiers": [
@@ -406,98 +406,98 @@
             2
           ],
           "winners": 0,
-          "each": 31751929.36
+          "each": 38155794.04
         },
         {
           "match": [
             5,
             1
           ],
-          "winners": 3,
-          "each": 659985.3
+          "winners": 4,
+          "each": 382453
         },
         {
           "match": [
             5,
             0
           ],
-          "winners": 6,
-          "each": 186100.5
+          "winners": 5,
+          "each": 172548.5
         },
         {
           "match": [
             4,
             2
           ],
-          "winners": 32,
-          "each": 5755.6
+          "winners": 44,
+          "each": 3234.2
         },
         {
           "match": [
             4,
             1
           ],
-          "winners": 635,
-          "each": 362.5
+          "winners": 780,
+          "each": 228
         },
         {
           "match": [
             3,
             2
           ],
-          "winners": 1469,
-          "each": 172.3
+          "winners": 1612,
+          "each": 121.3
         },
         {
           "match": [
             4,
             0
           ],
-          "winners": 1273,
-          "each": 144.6
+          "winners": 1495,
+          "each": 95.1
         },
         {
           "match": [
             2,
             2
           ],
-          "winners": 21561,
-          "each": 27.2
+          "winners": 22740,
+          "each": 19.9
         },
         {
           "match": [
             3,
             1
           ],
-          "winners": 29913,
-          "each": 21.9
+          "winners": 29558,
+          "each": 17.1
         },
         {
           "match": [
             3,
             0
           ],
-          "winners": 65608,
-          "each": 18.9
+          "winners": 62896,
+          "each": 15.2
         },
         {
           "match": [
             1,
             2
           ],
-          "winners": 112231,
-          "each": 13.8
+          "winners": 110249,
+          "each": 10.8
         },
         {
           "match": [
             2,
             1
           ],
-          "winners": 456060,
-          "each": 10.2
+          "winners": 400229,
+          "each": 9
         }
       ],
-      "jackpot": "€31,751,929"
+      "jackpot": "€38,155,794"
     }
   }
 }
