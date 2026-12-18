@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:09:13.093Z",
+  "updated": "2026-12-18T22:42:38.569Z",
   "games": {
     "euromillions": {
       "drawNumber": 2008,
@@ -396,7 +396,7 @@
       "jackpot": "€3,529,248"
     },
     "eurojackpot": {
-      "date": "2026-12-15",
+      "date": "2026-12-18",
       "confirmed": true,
       "jackpotWinners": 0,
       "tiers": [
@@ -406,98 +406,98 @@
             2
           ],
           "winners": 0,
-          "each": 38155794.04
+          "each": 47526422.2
         },
         {
           "match": [
             5,
             1
           ],
-          "winners": 4,
-          "each": 382453
+          "winners": 3,
+          "each": 717926.8
         },
         {
           "match": [
             5,
             0
           ],
-          "winners": 5,
-          "each": 172548.5
+          "winners": 9,
+          "each": 134959.1
         },
         {
           "match": [
             4,
             2
           ],
-          "winners": 44,
-          "each": 3234.2
+          "winners": 42,
+          "each": 4770.2
         },
         {
           "match": [
             4,
             1
           ],
-          "winners": 780,
-          "each": 228
+          "winners": 713,
+          "each": 351.2
         },
         {
           "match": [
             3,
             2
           ],
-          "winners": 1612,
-          "each": 121.3
+          "winners": 1668,
+          "each": 165.1
         },
         {
           "match": [
             4,
             0
           ],
-          "winners": 1495,
-          "each": 95.1
+          "winners": 1508,
+          "each": 132.8
         },
         {
           "match": [
             2,
             2
           ],
-          "winners": 22740,
-          "each": 19.9
+          "winners": 26798,
+          "each": 23.8
         },
         {
           "match": [
             3,
             1
           ],
-          "winners": 29558,
-          "each": 17.1
+          "winners": 32233,
+          "each": 22.1
         },
         {
           "match": [
             3,
             0
           ],
-          "winners": 62896,
-          "each": 15.2
+          "winners": 69136,
+          "each": 19.5
         },
         {
           "match": [
             1,
             2
           ],
-          "winners": 110249,
-          "each": 10.8
+          "winners": 148878,
+          "each": 11.3
         },
         {
           "match": [
             2,
             1
           ],
-          "winners": 400229,
-          "each": 9
+          "winners": 488360,
+          "each": 10.4
         }
       ],
-      "jackpot": "€38,155,794"
+      "jackpot": "€47,526,422"
     }
   }
 }
