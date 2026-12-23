@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:48:27.441Z",
+  "updated": "2026-12-23T14:52:49.071Z",
   "games": {
     "euromillions": {
       "drawNumber": 2009,
@@ -324,17 +324,17 @@
       "nextJackpot": "£10,000 every month for 30 years"
     },
     "irish-lotto": {
-      "date": "2026-12-19",
+      "date": "2026-12-21",
       "confirmed": true,
-      "jackpotWinners": 0,
+      "jackpotWinners": 1,
       "tiers": [
         {
           "match": [
             6,
             0
           ],
-          "winners": 0,
-          "each": 3927600
+          "winners": 1,
+          "each": 4094391
         },
         {
           "match": [
@@ -342,38 +342,38 @@
             1
           ],
           "winners": 0,
-          "each": 71782
+          "each": 90164
         },
         {
           "match": [
             5,
             0
           ],
-          "winners": 22,
-          "each": 1212
+          "winners": 6,
+          "each": 1861
         },
         {
           "match": [
             4,
             1
           ],
-          "winners": 50,
-          "each": 134
+          "winners": 19,
+          "each": 148
         },
         {
           "match": [
             4,
             0
           ],
-          "winners": 884,
-          "each": 47
+          "winners": 402,
+          "each": 43
         },
         {
           "match": [
             3,
             1
           ],
-          "winners": 1286,
+          "winners": 559,
           "each": 21
         },
         {
@@ -381,7 +381,7 @@
             2,
             1
           ],
-          "winners": 11759,
+          "winners": 5317,
           "each": 4
         },
         {
@@ -389,14 +389,14 @@
             3,
             0
           ],
-          "winners": 14912,
+          "winners": 6571,
           "each": 4
         }
       ],
-      "jackpot": "€3,927,600"
+      "jackpot": "€4,094,391"
     },
     "eurojackpot": {
-      "date": "2026-12-18",
+      "date": "2026-12-22",
       "confirmed": true,
       "jackpotWinners": 0,
       "tiers": [
@@ -406,98 +406,98 @@
             2
           ],
           "winners": 0,
-          "each": 47526422.2
+          "each": 57769603.88
         },
         {
           "match": [
             5,
             1
           ],
-          "winners": 3,
-          "each": 717926.8
+          "winners": 10,
+          "each": 190380.6
         },
         {
           "match": [
             5,
             0
           ],
-          "winners": 9,
-          "each": 134959.1
+          "winners": 14,
+          "each": 76689.8
         },
         {
           "match": [
             4,
             2
           ],
-          "winners": 42,
-          "each": 4770.2
+          "winners": 24,
+          "each": 7379
         },
         {
           "match": [
             4,
             1
           ],
-          "winners": 713,
-          "each": 351.2
+          "winners": 811,
+          "each": 272.9
         },
         {
           "match": [
             3,
             2
           ],
-          "winners": 1668,
-          "each": 165.1
+          "winners": 1303,
+          "each": 186.8
         },
         {
           "match": [
             4,
             0
           ],
-          "winners": 1508,
-          "each": 132.8
+          "winners": 2006,
+          "each": 88.2
         },
         {
           "match": [
             2,
             2
           ],
-          "winners": 26798,
-          "each": 23.8
+          "winners": 18464,
+          "each": 30.5
         },
         {
           "match": [
             3,
             1
           ],
-          "winners": 32233,
-          "each": 22.1
+          "winners": 33182,
+          "each": 19
         },
         {
           "match": [
             3,
             0
           ],
-          "winners": 69136,
-          "each": 19.5
+          "winners": 82320,
+          "each": 15.1
         },
         {
           "match": [
             1,
             2
           ],
-          "winners": 148878,
-          "each": 11.3
+          "winners": 95399,
+          "each": 15.1
         },
         {
           "match": [
             2,
             1
           ],
-          "winners": 488360,
-          "each": 10.4
+          "winners": 452969,
+          "each": 9.9
         }
       ],
-      "jackpot": "€47,526,422"
+      "jackpot": "€57,769,604"
     }
   }
 }
