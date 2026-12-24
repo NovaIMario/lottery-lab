@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:18:00.245Z",
+  "updated": "2026-12-24T23:26:17.369Z",
   "games": {
     "euromillions": {
       "drawNumber": 2009,
@@ -260,19 +260,19 @@
       "nextJackpot": "£500,000"
     },
     "set-for-life": {
-      "drawNumber": 811,
-      "date": "2026-12-21",
+      "drawNumber": 812,
+      "date": "2026-12-24",
       "rounds": [
         {
           "main": [
             2,
-            5,
-            12,
-            13,
-            41
+            3,
+            9,
+            27,
+            29
           ],
           "bonus": [
-            7
+            2
           ]
         }
       ],
@@ -286,41 +286,41 @@
         },
         {
           "level": 2,
-          "winners": 0,
-          "text": "£0"
+          "winners": 1,
+          "text": "£10,000 every month for one year"
         },
         {
           "level": 3,
-          "winners": 36,
-          "total": 9000
+          "winners": 40,
+          "total": 10000
         },
         {
           "level": 4,
-          "winners": 173,
-          "total": 8650
+          "winners": 391,
+          "total": 19550
         },
         {
           "level": 5,
-          "winners": 1230,
-          "total": 36900
+          "winners": 1407,
+          "total": 42210
         },
         {
           "level": 6,
-          "winners": 9117,
-          "total": 182340
+          "winners": 14505,
+          "total": 290100
         },
         {
           "level": 7,
-          "winners": 16947,
-          "total": 169470
+          "winners": 17985,
+          "total": 179850
         },
         {
           "level": 8,
-          "winners": 128292,
-          "total": 641460
+          "winners": 181114,
+          "total": 905570
         }
       ],
-      "nextDraw": "2026-12-24",
+      "nextDraw": "2026-12-28",
       "nextJackpot": "£10,000 every month for 30 years"
     },
     "irish-lotto": {
