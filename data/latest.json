@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T00:25:58.649Z",
+  "updated": "2026-12-31T15:16:44.196Z",
   "games": {
     "euromillions": {
       "drawNumber": 2011,
@@ -90,7 +90,7 @@
         }
       ],
       "nextDraw": "2027-01-01",
-      "nextJackpot": "£21,000,000"
+      "nextJackpot": "£23,000,000"
     },
     "lotto": {
       "drawNumber": 3237,
