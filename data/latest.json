@@ -1,26 +1,26 @@
 {
-  "updated": "2027-01-01T00:22:24.350Z",
+  "updated": "2027-01-02T00:38:04.115Z",
   "games": {
     "euromillions": {
-      "drawNumber": 2011,
-      "date": "2026-12-29",
+      "drawNumber": 2012,
+      "date": "2027-01-01",
       "rounds": [
         {
           "main": [
-            13,
-            26,
-            35,
-            36,
-            37
+            3,
+            33,
+            37,
+            39,
+            45
           ],
           "bonus": [
-            6,
-            10
+            1,
+            8
           ]
         }
       ],
       "confirmed": true,
-      "jackpot": "£14,203,500",
+      "jackpot": "£24,182,050",
       "jackpotWinners": 0,
       "tiers": [
         {
@@ -30,67 +30,67 @@
         },
         {
           "level": 2,
-          "winners": 1,
-          "total": 193693.4
-        },
-        {
-          "level": 3,
           "winners": 0,
           "total": 0
         },
         {
+          "level": 3,
+          "winners": 1,
+          "total": 52062.1
+        },
+        {
           "level": 4,
-          "winners": 8,
-          "total": 10254.4
+          "winners": 9,
+          "total": 10423.8
         },
         {
           "level": 5,
-          "winners": 164,
-          "total": 18040
+          "winners": 179,
+          "total": 20871.4
         },
         {
           "level": 6,
-          "winners": 388,
-          "total": 19555.2
+          "winners": 404,
+          "total": 21533.2
         },
         {
           "level": 7,
-          "winners": 356,
-          "total": 12531.2
+          "winners": 443,
+          "total": 15549.3
         },
         {
           "level": 8,
-          "winners": 5744,
-          "total": 67779.2
+          "winners": 5866,
+          "total": 71565.2
         },
         {
           "level": 9,
-          "winners": 7609,
-          "total": 73807.3
+          "winners": 8004,
+          "total": 80040
         },
         {
           "level": 10,
-          "winners": 17473,
-          "total": 136289.4
+          "winners": 20225,
+          "total": 153710
         },
         {
           "level": 11,
-          "winners": 31285,
-          "total": 168939
+          "winners": 32470,
+          "total": 178585
         },
         {
           "level": 12,
-          "winners": 113510,
-          "total": 510795
+          "winners": 121743,
+          "total": 560017.8
         },
         {
           "level": 13,
-          "winners": 266456,
-          "total": 799368
+          "winners": 297298,
+          "total": 921623.8
         }
       ],
-      "nextDraw": "2027-01-01",
-      "nextJackpot": "£23,000,000"
+      "nextDraw": "2027-01-05",
+      "nextJackpot": "£31,000,000"
     },
     "lotto": {
       "drawNumber": 3237,
@@ -191,19 +191,19 @@
       "nextJackpot": "£2,000,000"
     },
     "thunderball": {
-      "drawNumber": 4035,
-      "date": "2026-12-30",
+      "drawNumber": 4036,
+      "date": "2027-01-01",
       "rounds": [
         {
           "main": [
-            12,
-            24,
-            32,
-            36,
-            39
+            1,
+            7,
+            17,
+            26,
+            36
           ],
           "bonus": [
-            1
+            3
           ]
         }
       ],
@@ -217,46 +217,46 @@
         },
         {
           "level": 2,
-          "winners": 0,
-          "total": 0
+          "winners": 4,
+          "total": 20000
         },
         {
           "level": 3,
-          "winners": 28,
-          "total": 7000
+          "winners": 24,
+          "total": 6000
         },
         {
           "level": 4,
-          "winners": 279,
-          "total": 27900
+          "winners": 316,
+          "total": 31600
         },
         {
           "level": 5,
-          "winners": 581,
-          "total": 11620
+          "winners": 787,
+          "total": 15740
         },
         {
           "level": 6,
-          "winners": 9325,
-          "total": 93250
+          "winners": 10800,
+          "total": 108000
         },
         {
           "level": 7,
-          "winners": 6187,
-          "total": 61870
+          "winners": 9195,
+          "total": 91950
         },
         {
           "level": 8,
-          "winners": 25950,
-          "total": 129750
+          "winners": 37010,
+          "total": 185050
         },
         {
           "level": 9,
-          "winners": 34722,
-          "total": 104166
+          "winners": 42901,
+          "total": 128703
         }
       ],
-      "nextDraw": "2027-01-01",
+      "nextDraw": "2027-01-02",
       "nextJackpot": "£500,000"
     },
     "set-for-life": {
@@ -396,7 +396,7 @@
       "jackpot": "€2,689,268"
     },
     "eurojackpot": {
-      "date": "2026-12-29",
+      "date": "2027-01-01",
       "confirmed": true,
       "jackpotWinners": 0,
       "tiers": [
@@ -406,98 +406,98 @@
             2
           ],
           "winners": 0,
-          "each": 81100929.52
+          "each": 96235894.6
         },
         {
           "match": [
             5,
             1
           ],
-          "winners": 2,
-          "each": 1116813.5
+          "winners": 1,
+          "each": 3047333
         },
         {
           "match": [
             5,
             0
           ],
-          "winners": 7,
-          "each": 179951.6
+          "winners": 10,
+          "each": 171855.4
         },
         {
           "match": [
             4,
             2
           ],
-          "winners": 32,
-          "each": 6493.1
+          "winners": 47,
+          "each": 6031.3
         },
         {
           "match": [
             4,
             1
           ],
-          "winners": 888,
-          "each": 292.4
+          "winners": 966,
+          "each": 366.8
         },
         {
           "match": [
             3,
             2
           ],
-          "winners": 1587,
-          "each": 180
+          "winners": 2321,
+          "each": 167.9
         },
         {
           "match": [
             4,
             0
           ],
-          "winners": 2081,
-          "each": 99.8
+          "winners": 2412,
+          "each": 117.5
         },
         {
           "match": [
             2,
             2
           ],
-          "winners": 22429,
-          "each": 29.5
+          "winners": 34627,
+          "each": 26
         },
         {
           "match": [
             3,
             1
           ],
-          "winners": 36147,
-          "each": 20.4
+          "winners": 45804,
+          "each": 22
         },
         {
           "match": [
             3,
             0
           ],
-          "winners": 90289,
-          "each": 15.5
+          "winners": 121209,
+          "each": 15.7
         },
         {
           "match": [
             1,
             2
           ],
-          "winners": 116294,
-          "each": 15
+          "winners": 186161,
+          "each": 12.8
         },
         {
           "match": [
             2,
             1
           ],
-          "winners": 519470,
-          "each": 10.1
+          "winners": 676004,
+          "each": 10.6
         }
       ],
-      "jackpot": "€81,100,930"
+      "jackpot": "€96,235,895"
     }
   }
 }
